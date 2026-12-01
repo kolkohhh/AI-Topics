@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+camera_frames/
+received_frames/
+annotated_frames/
+model_test/
+/frames/
+/reviewed_labels/
+/dataset/
+*.pt
